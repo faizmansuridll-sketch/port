@@ -11,6 +11,13 @@
   height: 100vh;
   box-sizing: border-box;
   will-change: transform;
+  cursor: grab;
+  user-select: none;
+}
+.work-section img,
+.work-section a {
+  -webkit-user-drag: none;
+  user-select: none;
 }
 .work-container {
   margin: auto;
